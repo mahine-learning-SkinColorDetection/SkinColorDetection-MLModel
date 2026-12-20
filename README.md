@@ -35,12 +35,6 @@ The architecture diagram below provides a source-verified overview in the meanti
 - [Use the application](#use-the-application)
 - [Model artifacts](#model-artifacts)
 - [Evaluation and results](#evaluation-and-results)
-- [Limitations](#limitations)
-- [Troubleshooting](#troubleshooting)
-- [Future work](#future-work)
-- [Contributing](#contributing)
-- [License and academic notice](#license-and-academic-notice)
-- [Contact and project information](#contact-and-project-information)
 
 ## Problem and objectives
 
